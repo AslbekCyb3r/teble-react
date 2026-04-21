@@ -36,14 +36,9 @@ export default function App() {
         <tbody>
           {books.map((item) => (
             <tr key={item.id} className="text-center">
-              <td className="border p-2">
-                <img
-                  src={item.img}
-                  alt=""
-                  className="w-[60px] h-[60px] object-cover mx-auto rounded"
-                />
-              </td>
+             
               <td className="border p-2">{item.name}</td>
+              <td className="border p-2">{item.author}</td>
     
             </tr>
           ))}
